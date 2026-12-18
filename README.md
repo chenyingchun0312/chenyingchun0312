@@ -40,11 +40,43 @@
 
 ## 精选项目
 
-| 项目 | 它能做什么 |
-| :--- | :--- |
-| **[logic-agent](https://github.com/chenyingchun0312/logic-agent)**<br><sub>`Python` · `C` · `MCP`</sub> | 让 AI Agent 用上逻辑分析仪：把采集、波形分析和 22 类协议解码封装成受限的 MCP 工具集，而不是把原始波形塞进模型上下文。<br>已发布到 npm：[`logic-agent-mcp`](https://www.npmjs.com/package/logic-agent-mcp) |
-| **[zephyr‑docs‑zh](https://github.com/chenyingchun0312/zephyr-docs-zh)**<br><sub>`Zephyr` · `Docs`</sub> | Zephyr 项目文档的中文翻译（非官方）。<br>[📖 在线阅读](https://chenyingchun0312.github.io/zephyr-docs-zh/) |
-| **[design_pattern](https://github.com/chenyingchun0312/design_pattern)**<br><sub>`C` · `RT-Thread`</sub> | 嵌入式 C 设计模式的学习与实践，基于 RT-Thread，可一键部署、测试和运行。 |
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="190">项目</th>
+      <th align="left">它能做什么</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top" width="190">
+        <strong><a href="https://github.com/chenyingchun0312/logic-agent">logic-agent</a></strong><br>
+        <sub><code>Python</code> · <code>C</code> · <code>MCP</code></sub>
+      </td>
+      <td valign="top">
+        让 AI Agent 用上逻辑分析仪：把采集、波形分析和 22 类协议解码封装成受限的 MCP 工具集，而不是把原始波形塞进模型上下文。<br>
+        已发布到 npm：<a href="https://www.npmjs.com/package/logic-agent-mcp"><code>logic-agent-mcp</code></a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" width="190">
+        <strong><a href="https://github.com/chenyingchun0312/zephyr-docs-zh">zephyr-docs-zh</a></strong><br>
+        <sub><code>Zephyr</code> · <code>Docs</code></sub>
+      </td>
+      <td valign="top">
+        Zephyr 项目文档的中文翻译（非官方）。<br>
+        <a href="https://chenyingchun0312.github.io/zephyr-docs-zh/">📖 在线阅读</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" width="190">
+        <strong><a href="https://github.com/chenyingchun0312/design_pattern">design_pattern</a></strong><br>
+        <sub><code>C</code> · <code>RT-Thread</code></sub>
+      </td>
+      <td valign="top">嵌入式 C 设计模式的学习与实践，基于 RT-Thread，可一键部署、测试和运行。</td>
+    </tr>
+  </tbody>
+</table>
 
 更多探索：[west_demo](https://github.com/chenyingchun0312/west_demo) —— 使用 west 管理 submodule；[doc](https://github.com/chenyingchun0312/doc) —— 工作与学习笔记。
 
