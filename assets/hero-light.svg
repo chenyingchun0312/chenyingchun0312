@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">陈迎春 · Chen Yingchun</title>
+  <desc id="desc">嵌入式软件工程师，关注 Zephyr RTOS、BLE、嵌入式调试与 AI 工具链。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.56" stop-color="#F5FAFA"/>
+      <stop offset="1" stop-color="#DDF7EE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(967 170) rotate(90) scale(206 246)">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#5EEAD4" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F766E" stop-opacity="0.15"/>
+      <stop offset="0.48" stop-color="#0D9488" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#D97706" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="891" y1="95" x2="1041" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#334155" fill-opacity="0.14"/>
+    </pattern>
+    <pattern id="micro" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.7" fill="#0D9488" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#dots)"/>
+  <rect x="682" y="0" width="518" height="340" rx="24" fill="url(#micro)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#glow)"/>
+  <path d="M0 340V299C115 263 176 302 286 270C395 238 458 171 576 190C680 207 682 92 788 54C876 23 928 0 988 0H1200" fill="none" stroke="#0D9488" stroke-opacity="0.18" stroke-width="1.5"/>
+  <path d="M0 322C128 286 207 333 326 284C428 242 489 165 598 205C720 249 781 86 880 52C959 26 1020 8 1200 22" fill="none" stroke="#0D9488" stroke-opacity="0.12" stroke-width="1"/>
+  <rect x="0" y="0" width="10" height="340" fill="url(#edge)" opacity="0.9"/>
+
+  <!-- Top label -->
+  <rect x="72" y="42" width="388" height="36" rx="18" fill="#CCFBF1" stroke="#5EEAD4" stroke-opacity="0.9"/>
+  <circle cx="94" cy="60" r="4" fill="#0D9488"/>
+  <text x="108" y="66" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2.7" fill="#0F766E">EMBEDDED SOFTWARE ENGINEER</text>
+
+  <!-- Headline -->
+  <text x="66" y="171" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', 'Segoe UI', sans-serif" font-size="96" font-weight="800" letter-spacing="4" fill="#0F172A">陈迎春</text>
+  <rect x="404" y="112" width="2" height="64" rx="1" fill="#0D9488" fill-opacity="0.7"/>
+  <text x="431" y="141" font-family="'Segoe UI', Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="3.6" fill="#0F766E">CHEN YINGCHUN</text>
+  <text x="433" y="178" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="23" font-weight="400" letter-spacing="1.2" fill="#475569">嵌入式软件工程师 · 现居无锡</text>
+
+  <!-- Tagline -->
+  <text x="76" y="255" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="24" font-weight="500" letter-spacing="0.6" fill="#334155">Zephyr RTOS  ·  BLE  ·  嵌入式调试与 AI 工具链</text>
+  <rect x="76" y="282" width="58" height="3" rx="1.5" fill="#D97706"/>
+  <text x="150" y="290" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="15" font-weight="500" letter-spacing="1.8" fill="#0369A1">OPEN SOURCE  /  EMBEDDED  /  TOOLS</text>
+
+  <!-- Chip illustration -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="966" cy="170" r="140" stroke="#0D9488" stroke-opacity="0.24" stroke-width="1.4" stroke-dasharray="3 9"/>
+    <circle cx="966" cy="170" r="119" stroke="#0D9488" stroke-opacity="0.26" stroke-width="1.2"/>
+    <path d="M1021 72V48H1101L1129 24" stroke="#0D9488" stroke-opacity="0.62" stroke-width="2.4"/>
+    <path d="M921 72V55L894 31H864" stroke="#0D9488" stroke-opacity="0.46" stroke-width="2.4"/>
+    <path d="M996 268V295L1024 319H1065" stroke="#0D9488" stroke-opacity="0.52" stroke-width="2.4"/>
+    <path d="M921 268V291L892 316" stroke="#0D9488" stroke-opacity="0.38" stroke-width="2.4"/>
+    <path d="M1064 147H1100L1122 125H1142" stroke="#0D9488" stroke-opacity="0.62" stroke-width="2.4"/>
+    <path d="M1064 197H1091L1119 220H1144" stroke="#0D9488" stroke-opacity="0.5" stroke-width="2.4"/>
+    <path d="M1064 222H1084L1100 238" stroke="#D97706" stroke-opacity="0.62" stroke-width="2.2"/>
+    <path d="M868 122H848L830 104H812" stroke="#0D9488" stroke-opacity="0.46" stroke-width="2.4"/>
+    <path d="M868 222H846L828 240" stroke="#0D9488" stroke-opacity="0.36" stroke-width="2.4"/>
+
+    <!-- Pins -->
+    <g stroke="#0F766E" stroke-opacity="0.66" stroke-width="4">
+      <path d="M921 95V75"/><path d="M946 95V75"/><path d="M971 95V75"/><path d="M996 95V75"/><path d="M1021 95V75"/>
+      <path d="M921 245V265"/><path d="M946 245V265"/><path d="M971 245V265"/><path d="M996 245V265"/><path d="M1021 245V265"/>
+      <path d="M891 122H871"/><path d="M891 147H871"/><path d="M891 172H871"/><path d="M891 197H871"/><path d="M891 222H871"/>
+      <path d="M1041 122H1061"/><path d="M1041 147H1061"/><path d="M1041 172H1061"/><path d="M1041 197H1061"/><path d="M1041 222H1061"/>
+    </g>
+
+    <!-- Core -->
+    <rect x="891" y="95" width="150" height="150" rx="26" fill="url(#chip)" stroke="#0F766E" stroke-opacity="0.85" stroke-width="2"/>
+    <rect x="905" y="109" width="122" height="122" rx="18" stroke="#CCFBF1" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M905 132V114C905 110.7 907.7 108 911 108H929" stroke="#F0FDFA" stroke-opacity="0.95" stroke-width="2.5"/>
+    <circle cx="914" cy="118" r="3" fill="#F0FDFA" fill-opacity="0.9" stroke="none"/>
+    <text x="966" y="190" text-anchor="middle" font-family="'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="54" font-weight="700" letter-spacing="1" fill="#FFFFFF" stroke="none">CY</text>
+    <text x="966" y="214" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#D1FAE5" stroke="none">SINCE 2018</text>
+  </g>
+
+  <!-- Trace terminals -->
+  <g>
+    <circle cx="1129" cy="24" r="6" fill="#F5FAFA" stroke="#0D9488" stroke-width="2.5"/>
+    <circle cx="1129" cy="24" r="2" fill="#0D9488"/>
+    <circle cx="864" cy="31" r="4.5" fill="#2DD4BF" fill-opacity="0.9"/>
+    <circle cx="1065" cy="319" r="5" fill="#D97706" fill-opacity="0.92"/>
+    <circle cx="892" cy="316" r="4" fill="#14B8A6" fill-opacity="0.8"/>
+    <rect x="1138" y="121" width="8" height="8" rx="2" transform="rotate(45 1142 125)" fill="#0D9488"/>
+    <circle cx="1144" cy="220" r="4.5" fill="#14B8A6" fill-opacity="0.9"/>
+    <rect x="1096" y="234" width="8" height="8" rx="2" transform="rotate(45 1100 238)" fill="#D97706" fill-opacity="0.9"/>
+    <circle cx="812" cy="104" r="4.5" fill="#0D9488" fill-opacity="0.9"/>
+    <circle cx="828" cy="240" r="3.5" fill="#14B8A6" fill-opacity="0.7"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="338" rx="23.5" fill="none" stroke="#0F172A" stroke-opacity="0.12"/>
+</svg>
