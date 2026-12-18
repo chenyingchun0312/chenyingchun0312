@@ -60,8 +60,8 @@
     </tr>
     <tr>
       <td valign="top" width="190">
-        <strong><a href="https://github.com/chenyingchun0312/zephyr-docs-zh">zephyr-docs-zh</a></strong><br>
-        <sub><code>Zephyr</code> · <code>Docs</code></sub>
+        <strong><a href="https://github.com/chenyingchun0312/zephyr-docs-zh">Zephyr 中文文档</a></strong><br>
+        <sub><code>zephyr-docs-zh</code> · <code>Docs</code></sub>
       </td>
       <td valign="top">
         Zephyr 项目文档的中文翻译（非官方）。<br>
